@@ -1,0 +1,60 @@
+<!-- SHowcasing the uses of form tag in html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic form using html</title>
+</head>
+
+<body>
+    <header>
+        <h3>Using HTML's form tag to create a simple form.</h3>
+    </header>
+
+    <main>
+        <!-- Declaring form tag -->
+        <!--action keyword is an attribute to attach a backend file with this form which stores all the data entered through this form. -->
+        <h4> Student Registration Form</h4>
+        <!-- Action attribute is used to send the form data to a backend file -->
+        <form action="/java.php">
+            <div>
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Enter your full name">
+            </div>
+            <br>
+            <div>
+                <label for="email">Email Id</label>
+                <input id="email" type="email" placeholder="Enter your college email">
+            </div>
+            <br>
+            <div>
+                <lable for="password">Password</lable>
+                <input id="password" type="password" placeholder="Enter your password">
+            </div>
+            <br>
+            <div>
+                <p>Select a class </p>
+
+                <label for="we">
+                    <input id="we" type="radio" value="Class X" name="class">class X
+                </label>
+                <label for="std">
+                    <input id="std" type="radio" value="Class XII" name="class">class XII
+                </label>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <hr><br>
+        <pre>For any Queries, doubt's feel free to 
+Contact us on: <u>ABC@gmail.com</u></pre>
+
+    </footer>
+
+</body>
+
+</html>

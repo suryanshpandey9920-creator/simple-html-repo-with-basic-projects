@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2nd form</title>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <h2>Form creation using html</h2>
+        <br><hr>
+        <h4>A simple form for student domain selection</h4>
+        <form action="index.php">
+            <div>
+                <lable for="name"> Name :
+                    <input type="text" placeholder="Enter your full name." id="name"> 
+                </lable>
+            </div>
+            <br>
+             <div>
+                <lable for="email"> Email :
+                    <input type="email" placeholder="Enter your College Email_ID." id="name"> 
+                </lable>
+            </div>
+            <br>
+             <div>
+                <lable for="Number"> Contact no :
+                    <input type="tel" placeholder="Enter your contact no." id="name"> 
+                </lable>
+            </div>
+            <br>
+             <div>
+                <lable for="domain"> *Domain :
+                    <select type="domain" id="domain" > 
+                        <option value="AI&ML">AI & ML</option>
+                        <option value="C C">Cloud Computing</option>
+                        <option value="Web_Dev">Web Development</option>
+                        <option value="Cyber Security">Cyber Security</option>
+                        <option value="Robotics">Robotics</option>
+                    </select>
+                </lable>
+                
+            </div>
+            
+
+            <!-- Checkboxes for selecting multiple option's at once -->
+           
+            <div>
+                <br>
+                <p>Students Favourite domain.</p>
+                <lable for="id_1">
+                    <input type="checkbox" value="Artificial Intelligence" name="A I" id="id_1"> Artificial Intelligence
+                </lable>
+            </div>
+                <br>
+            <div> 
+                <lable for="id_2">
+                    <input type="checkbox" value="Machine Learning" name="M_L" id="id_=2">  Machine Learning
+                </lable>
+            </div>
+            <br>
+            <input type="submit" value="submit"></input>
+        </form>
+    </main>
+    <br><hr>
+    <footer>
+        <p> I-frame tag is used to fetch this video in this website.</p>
+
+        <br>
+        <iframe width="400" height="230" src="https://www.youtube.com/embed/NxS-_bK6WYI?si=TgFaZrRA-D0-tRyj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen ></iframe>
+        
+        <br>
+        <hr>
+        <p>F1_Racing Video</p>
+        <video src="f1_video.mp4" height="450" title="F1_Race Scenes" controls > The F-1</video>
+    </footer>
+</body>
+</html>
